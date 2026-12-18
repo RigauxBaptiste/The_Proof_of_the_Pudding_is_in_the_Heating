@@ -39,6 +39,15 @@ Cf. the manuscript: "The experiment was carried out in collaboration with Energe
 - Code (`.py`, `.do` files) is licensed under the MIT License (see `LICENSE`).
 - Data (`.csv`, `.dta` files and data archives in `.zip`) is licensed under CC BY 4.0 (see `LICENSE-DATA`).
 
+## Citation
+
+If you use this code or data, please cite: 
+Baptiste Rigaux, Sam Hamels, Marten Ovaere, The proof of the pudding is in the heating: A field experiment on household engagement with heat pump flexibility,
+Energy Economics, Volume 148, 2025, 108565, ISSN 0140-9883,
+https://doi.org/10.1016/j.eneco.2025.108565.
+
+and the current replication package. 
+
 ## References:
 
 (**) Royal Meteorological Institute of Belgium. (2024). Open Data - Royal Meteorological Institute of Belgium
