@@ -34,6 +34,11 @@ Contact: baptiste.rigaux@ugent.be
 
 Cf. the manuscript: "The experiment was carried out in collaboration with Energent, a Ghent-based local energy cooperative with around 2,000 members, developing renewable energy projects (See https://energent.be/). The cooperative selected nine participating households based on previous related and successful projects and coordinated the installation of hardware devices making it possible to remotely monitor and steer their HPs." As a result, while we worked in close collaboration with the cooperative, the researchers did not participate directly in the selection of the participants. 
 
+## License
+
+- Code (`.py`, `.do` files) is licensed under the MIT License (see `LICENSE`).
+- Data (`.csv`, `.dta` files and data archives in `.zip`) is licensed under CC BY 4.0 (see `LICENSE-DATA`).
+
 ## References:
 
 (**) Royal Meteorological Institute of Belgium. (2024). Open Data - Royal Meteorological Institute of Belgium
